@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnSubmit
+id checkCoding
+id checkPoster
+id checkQuiz
+id etEmail
+id etName
+id etPRN
+id radioFemale
+id radioGroup
+id radioMale
+id toggleWorkshop
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.EventRegistrationForm
+style Theme.EventRegistrationForm
+xml backup_rules
+xml data_extraction_rules
